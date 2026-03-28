@@ -1,0 +1,95 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 999,
+    "currency": "BDT",
+    "duration": "Monthly",
+    "description": "Perfect for beginners who want to start their fitness journey.",
+    "features": [
+      "Access to all gym equipment",
+      "Full cardio section access",
+      "Locker facility",
+      "1 Free fitness consultation",
+      "Open gym hours (6AM - 10PM)",
+      "Basic workout guidance",
+      "Changing room access",
+      "Free drinking water",
+      "Mobile app access (basic tracking)",
+      "Weekly progress check",
+      "Community support group access"
+    ],
+    "popular": false
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 1999,
+    "currency": "BDT",
+    "duration": "Monthly",
+    "description": "Best for regular gym users who want guided workouts.",
+    "features": [
+      "All Basic Plan features",
+      "Personal trainer (2 sessions/week)",
+      "Access to group classes (Zumba, Yoga, HIIT)",
+      "Diet plan guidance",
+      "Body progress tracking",
+      "Priority support from trainers",
+      "Fitness assessment every month",
+      "Workout plan customization",
+      "Access to strength training zone",
+      "Mobile app access (advanced tracking)",
+      "Discount on supplements (5%)",
+      "Access to weekend workshops"
+    ],
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 2999,
+    "currency": "BDT",
+    "duration": "Monthly",
+    "description": "Advanced plan for serious fitness goals and transformation.",
+    "features": [
+      "All Standard Plan features",
+      "Daily personal trainer support",
+      "Custom diet & nutrition plan",
+      "Supplement guidance",
+      "24/7 gym access",
+      "Steam & shower facility",
+      "Injury prevention & recovery guidance",
+      "Weekly body composition analysis",
+      "Priority booking for classes",
+      "Access to premium equipment",
+      "Free fitness merchandise (T-shirt)",
+      "Exclusive WhatsApp support with trainer",
+      "10% discount on supplements"
+    ],
+    "popular": false
+  },
+  {
+    "id": 4,
+    "name": "Annual Plan",
+    "price": 19999,
+    "currency": "BDT",
+    "duration": "Yearly",
+    "description": "Save more with long-term commitment and premium benefits.",
+    "features": [
+      "All Premium Plan features",
+      "2 Months FREE",
+      "Priority trainer support",
+      "Free gym merchandise kit",
+      "Exclusive member-only events",
+      "Free health checkup (once a year)",
+      "VIP locker access",
+      "Guest pass (2 per month)",
+      "Early access to new equipment",
+      "Special discount on personal training (15%)",
+      "Nutritionist consultation (quarterly)",
+      "Access to all branches",
+      "Dedicated support manager"
+    ],
+    "popular": false
+  }
+]
